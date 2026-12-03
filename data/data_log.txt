@@ -1,0 +1,1 @@
+2026-12-02 01:08 | source=yfinance | tickers=20 | start=2019-01-01 | rows=1989
